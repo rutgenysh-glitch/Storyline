@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_5kXcR9fs289_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">MODULO 3 INSTRUMENTOS DE OBSERVACIÓN Y EVALUACIÓN DEL USO DE LAS TIC.</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="MODULO_3_INSTRUMENTOS_DE_OBSERVACIÓN_Y_EVALUACIÓN_DEL_USO_DE_LAS_TIC._ORG">
+    <organization identifier="MODULO_3_INSTRUMENTOS_DE_OBSERVACIÓN_Y_EVALUACIÓN_DEL_USO_DE_LAS_TIC._ORG">
+      <title>MODULO 3 INSTRUMENTOS DE OBSERVACIÓN Y EVALUACIÓN DEL USO DE LAS TIC.</title>
+      <item identifier="MODULO_3_INSTRUMENTOS_DE_OBSERVACIÓN_Y_EVALUACIÓN_DEL_USO_DE_LAS_TIC._SCO" isvisible="true" identifierref="__5kXcR9fs289_course_id_RES">
+        <title>MODULO 3 INSTRUMENTOS DE OBSERVACIÓN Y EVALUACIÓN DEL USO DE LAS TIC.</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__5kXcR9fs289_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="story_content/6j54IizeFa5_80_DX1582_DY1582.swf" />
+      <file href="mobile/6j54IizeFa5_80_DX1582_DY1582_CX1186_CY325.png" />
+      <file href="story_content/5uVOu3I8HIJ_80_DX1582_DY1582.swf" />
+      <file href="mobile/5uVOu3I8HIJ_80_DX1582_DY1582_CX1186_CY325.png" />
+      <file href="story_content/68Yn2m7q6Zv_80_DX234_DY234.swf" />
+      <file href="mobile/68Yn2m7q6Zv_80_DX234_DY234_CX163_CY132.png" />
+      <file href="story_content/6aiuhcypWFZ_80_DX260_DY260.swf" />
+      <file href="mobile/6aiuhcypWFZ_80_DX260_DY260_CX187_CY193.png" />
+      <file href="story_content/68DIgv6ucHW_80_DX312_DY312.swf" />
+      <file href="mobile/68DIgv6ucHW_80_DX312_DY312_CX184_CY234.png" />
+      <file href="story_content/62s7hT9MuAu_80_DX292_DY292.swf" />
+      <file href="mobile/62s7hT9MuAu_80_DX292_DY292_CX209_CY219.png" />
+      <file href="story_content/6KPXDZjLpzJ_22050_48_0.mp3" />
+      <file href="story_content/6Oe05p6XIUN_80_DX1932_DY1932.swf" />
+      <file href="mobile/6Oe05p6XIUN_80_DX1932_DY1932_CX1449_CY646.png" />
+      <file href="story_content/6Lbuw502m3W_80_DX310_DY310.swf" />
+      <file href="mobile/6Lbuw502m3W_80_DX310_DY310_CX156_CY174.png" />
+      <file href="story_content/6EBviQ6T3c7_80_DX330_DY330.swf" />
+      <file href="mobile/6EBviQ6T3c7_80_DX330_DY330_CX247_CY174.png" />
+      <file href="story_content/5lEOv4x6L2v_80_DX200_DY200.swf" />
+      <file href="mobile/5lEOv4x6L2v_80_DX200_DY200_CX46_CY85.png" />
+      <file href="story_content/6N76FlAb61W_80_DX242_DY242.swf" />
+      <file href="mobile/6N76FlAb61W_80_DX242_DY242_CX181_CY140.png" />
+      <file href="story_content/5z3zgjVOq0E_22050_48_0.mp3" />
+      <file href="story_content/6GQl4vXaruZ_80_DX1840_DY1840.swf" />
+      <file href="mobile/6GQl4vXaruZ_80_DX1840_DY1840_CX1380_CY545.png" />
+      <file href="story_content/6nGg2iYKPqB_80_DX204_DY204.swf" />
+      <file href="mobile/6nGg2iYKPqB_80_DX204_DY204_CX91_CY114.png" />
+      <file href="story_content/6WCxgueqLbb_80_DX480_DY480.swf" />
+      <file href="mobile/6WCxgueqLbb_80_DX480_DY480_CX277_CY270.png" />
+      <file href="story_content/6ZKUX23A7gi_80_DX448_DY448.swf" />
+      <file href="mobile/6ZKUX23A7gi_80_DX448_DY448_CX336_CY111.png" />
+      <file href="story_content/60egaezxTvb_22050_48_0.mp3" />
+      <file href="story_content/6KE4jBR6aCI_80_DX1632_DY1632.swf" />
+      <file href="mobile/6KE4jBR6aCI_80_DX1632_DY1632_CX1224_CY546.png" />
+      <file href="story_content/5lNCAmcLtdP_80_DX270_DY270.swf" />
+      <file href="mobile/5lNCAmcLtdP_80_DX270_DY270_CX147_CY200.png" />
+      <file href="story_content/5pumBwejZfl_80_DX394_DY394.swf" />
+      <file href="mobile/5pumBwejZfl_80_DX394_DY394_CX256_CY220.png" />
+      <file href="story_content/5niEwelzMJk_22050_48_0.mp3" />
+      <file href="story_content/6fNbUXJQAxX_80_DX1440_DY1440.swf" />
+      <file href="mobile/6fNbUXJQAxX_80_DX1440_DY1440_CX1080_CY481.png" />
+      <file href="story_content/5X1HvpsQoi4_80_DX1440_DY1440.swf" />
+      <file href="mobile/5X1HvpsQoi4_80_DX1440_DY1440_CX1080_CY481.png" />
+      <file href="story_content/6MvHVWz6YJE_80_DX344_DY344.swf" />
+      <file href="mobile/6MvHVWz6YJE_80_DX344_DY344_CX148_CY194.png" />
+      <file href="story_content/6MINGAQVynK_80_DX328_DY328.swf" />
+      <file href="mobile/6MINGAQVynK_80_DX328_DY328_CX220_CY184.png" />
+      <file href="story_content/6l6bY16zPsZ_80_DX266_DY266.swf" />
+      <file href="mobile/6l6bY16zPsZ_80_DX266_DY266_CX148_CY149.png" />
+      <file href="mobile/5lEOv4x6L2v_80_DX200_DY200_CX81_CY150.png" />
+      <file href="story_content/6BE08HeTAql_22050_48_0.mp3" />
+      <file href="story_content/6CLbxwQXcN8_80_DX1760_DY1760.swf" />
+      <file href="mobile/6CLbxwQXcN8_80_DX1760_DY1760_CX1320_CY619.png" />
+      <file href="story_content/6DfH9sLxvUK_80_DX240_DY240.swf" />
+      <file href="mobile/6DfH9sLxvUK_80_DX240_DY240_CX147_CY168.png" />
+      <file href="story_content/6FjrENK4dFE_80_DX244_DY244.swf" />
+      <file href="mobile/6FjrENK4dFE_80_DX244_DY244_CX180_CY134.png" />
+      <file href="story_content/6SxHBADGUli_80_DX252_DY252.swf" />
+      <file href="mobile/6SxHBADGUli_80_DX252_DY252_CX187_CY126.png" />
+      <file href="story_content/5qE5aOi5AYy_80_DX340_DY340.swf" />
+      <file href="mobile/5qE5aOi5AYy_80_DX340_DY340_CX207_CY188.png" />
+      <file href="story_content/6OHrDrMEr0g_22050_48_0.mp3" />
+      <file href="story_content/6azsvLS6P0W_80_DX1694_DY1694.swf" />
+      <file href="mobile/6azsvLS6P0W_80_DX1694_DY1694_CX1270_CY595.png" />
+      <file href="story_content/63WvMCviWxe_80_DX314_DY314.swf" />
+      <file href="mobile/63WvMCviWxe_80_DX314_DY314_CX235_CY221.png" />
+      <file href="story_content/6GYQN1p36Ez_80_DX460_DY460.swf" />
+      <file href="mobile/6GYQN1p36Ez_80_DX460_DY460_CX264_CY268.png" />
+      <file href="story_content/6UlMLU0hQBM_22050_48_0.mp3" />
+      <file href="story_content/6LCPTe24shZ_80_DX240_DY240.swf" />
+      <file href="mobile/6LCPTe24shZ_80_DX240_DY240_CX180_CY180.gif" />
+      <file href="meta.xml" />
+      <file href="story_content/FontFactory.swf" />
+      <file href="story_content/fonts.swf" />
+      <file href="story_content/frame.xml" />
+      <file href="story_content/user.js" />
+      <file href="story.swf" />
+      <file href="story_content/frame.swf" />
+      <file href="story_content/slides/6PJVOMe1Pl1.swf" />
+      <file href="story_content/slides/5ZfNG6Oy8yz.swf" />
+      <file href="story_content/slides/6FIYSPzglEN.swf" />
+      <file href="story_content/slides/6afIh0tHbIN.swf" />
+      <file href="story_content/slides/5hzyRwusOrf.swf" />
+      <file href="story_content/slides/62tey0HHxuU.swf" />
+      <file href="story_content/slides/6DdpZUnNpAW.swf" />
+      <file href="story_content/data.swf" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5hzyRwusOrf.js" />
+      <file href="html5/data/js/5ZfNG6Oy8yz.js" />
+      <file href="html5/data/js/62tey0HHxuU.js" />
+      <file href="html5/data/js/6afIh0tHbIN.js" />
+      <file href="html5/data/js/6DdpZUnNpAW.js" />
+      <file href="html5/data/js/6FIYSPzglEN.js" />
+      <file href="html5/data/js/6PJVOMe1Pl1.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/app.min.js" />
+      <file href="html5/lib/stylesheets/main.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="story.html" />
+      <file href="story_flash.html" />
+      <file href="story_html5.html" />
+      <file href="analytics-frame.html" />
+      <file href="story_content/blank.html" />
+      <file href="story_content/story.js" />
+      <file href="index_lms.html" />
+      <file href="index_lms_html5.html" />
+      <file href="index_lms_flash.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/AICCFunctions.js" />
+      <file href="lms/API.js" />
+      <file href="lms/APIConstants.js" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/Configuration.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/lms.js" />
+      <file href="lms/LMSAPI.js" />
+      <file href="lms/NONEFunctions.js" />
+      <file href="lms/SCORM2004Functions.js" />
+      <file href="lms/SCORMFunctions.js" />
+      <file href="lms/UtilityFunctions.js" />
+    </resource>
+  </resources>
+</manifest>
